@@ -1,0 +1,20 @@
+
+extends layout
+
+block content
+  .container.mt-5
+    h1.text-primary.mb-3 Users Management
+
+    p.lead This page displays users stored in the sample model.
+
+    a.btn.btn-success.mb-4(href='/users/new') Add a user
+
+    .card.shadow-sm
+      .card-header.bg-primary.text-white
+        h5.mb-0 Registered Users
+      .card-body
+        ul.list-group
+          each user in users
+            li.list-group-item.d-flex.justify-content-between.align-items-center
+              a(href='/users/' + user.id)= user.name
+              span.text-muted= user.email

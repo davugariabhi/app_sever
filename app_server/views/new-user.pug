@@ -1,0 +1,12 @@
+extends layout
+
+block content
+  h1 Add a user
+  if error
+    p.error= error
+  form(method='POST', action='/users')
+    label(for='name') Name
+    input#name(type='text', name='name', required, value=values.name || '')
+    label(for='email') Email
+    input#email(type='email', name='email', required, value=values.email || '')
+    button.button(type='submit') Save user

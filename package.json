@@ -1,0 +1,21 @@
+{
+  "name": "app-server-mvc",
+  "version": "1.0.0",
+  "description": "A simple Express.js MVC application using Pug templates",
+  "main": "app.js",
+  "scripts": {
+    "start": "node ./bin/www",
+    "dev": "nodemon ./bin/www"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.9",
+    "debug": "^4.4.1",
+    "express": "^4.21.2",
+    "http-errors": "^2.0.1",
+    "morgan": "^1.10.0",
+    "pug": "^3.0.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}

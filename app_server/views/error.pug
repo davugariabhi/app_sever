@@ -1,0 +1,8 @@
+extends layout
+
+block content
+  h1= message
+  if error && error.status
+    p Status: #{error.status}
+  p The requested page could not be displayed.
+  a(href='/') Return home

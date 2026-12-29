@@ -1,0 +1,27 @@
+
+html, body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background-color: #128b93;
+}
+
+.express-home {
+    background-color: #128b93;
+    color: white;
+    min-height: 100vh;
+    width: 100%;
+    padding: 25px 20px;
+    box-sizing: border-box;
+}
+
+.express-home h1 {
+    color: white;
+    font-size: 38px;
+    font-weight: bold;
+}
+
+.express-home p {
+    color: white;
+    font-size: 16px;
+}
